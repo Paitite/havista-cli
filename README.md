@@ -1,7 +1,7 @@
 Havista CLI
 Home staging virtuel par intelligence artificielle
 
-(Édité par Paitite - https://paitite.com)
+(Édité par Paitite)
 
 Havista est un widget de home staging virtuel basé sur l’IA, destiné aux agences immobilières.
 Cette CLI fournit un outil minimal pour interagir avec les informations publiques d’Havista et tester votre environnement.
